@@ -1,0 +1,25 @@
+# ── Unity ──────────────────────────────
+SmartCommerceAR/Library/
+SmartCommerceAR/Temp/
+SmartCommerceAR/Logs/
+SmartCommerceAR/obj/
+SmartCommerceAR/Build/
+SmartCommerceAR/*.suo
+SmartCommerceAR/*.userprefs
+SmartCommerceAR/*.pidb
+SmartCommerceAR/*.booproj
+SmartCommerceAR/*.sln
+SmartCommerceAR/*.csproj
+SmartCommerceAR/*.unityproj
+SmartCommerceAR/[Ll]ibrary/
+SmartCommerceAR/[Tt]emp/
+SmartCommerceAR/[Oo]bj/
+SmartCommerceAR/[Bb]uild/
+SmartCommerceAR/[Bb]uilds/
+SmartCommerceAR/Assets/AssetStoreTools*
+
+# ── Sistema ────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log

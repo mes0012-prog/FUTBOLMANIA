@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Camisetas 3D | FUTBOLMANIA</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Model Viewer for 3D content -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+<body class="bg-light">
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="FUTBOLMANIA Logo" class="header-logo">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menú" onclick="document.querySelector('nav').classList.toggle('active')">
+                ☰
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="camisetas.html" class="active">Camisetas</a></li>
+                    <li><a href="estadios.html">Estadios 3D</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-padding">
+        <section class="container text-center header-section">
+            <h1 class="page-title">Galería de Camisetas 3D</h1>
+            <p class="page-subtitle">Nuestra colección principal, ahora visible de forma interactiva. Gíralas en 360 grados.</p>
+        </section>
+
+        <section class="container">
+            <div class="stadium-grid"> <!-- Using the same grid class for 3D cards -->
+                
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/parma/scene.gltf" alt="Parma 1ª Equipación" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>Parma Calcio</h3>
+                        <p>1ª Equipación</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/porto_shirt/scene.gltf" alt="FC Porto 2ª Equipación" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>FC Porto</h3>
+                        <p>2ª Equipación (Concept)</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/porto2/scene.gltf" alt="FC Porto 3ª Equipación" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>FC Porto</h3>
+                        <p>3ª Equipación</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/botafogo2007/scene.gltf" alt="Botafogo 2007" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>Botafogo</h3>
+                        <p>1ª Equipación (2007)</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/botafogo2019/scene.gltf" alt="Botafogo 2019" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>Botafogo</h3>
+                        <p>1ª Equipación (2019/20)</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/murcia/scene.gltf" alt="UCAM Murcia" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>C.F. UCAM Murcia</h3>
+                        <p>Edición Firmada por el Papa</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/marsella/scene.gltf" alt="Olympique Marsella" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>Olympique Marsella</h3>
+                        <p>1ª Equipación</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/shirt/scene.gltf" alt="UD Las Palmas" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>UD Las Palmas</h3>
+                        <p>1ª Equipación</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+
+                <div class="stadium-card">
+                    <div class="stadium-model-wrapper">
+                        <model-viewer src="models/belgica/scene.gltf" alt="Bélgica" auto-rotate camera-controls environment-image="neutral" shadow-intensity="1"></model-viewer>
+                    </div>
+                    <div class="stadium-info">
+                        <h3>Selección de Bélgica</h3>
+                        <p>1ª Equipación</p>
+                        <br>
+                        <a href="#" class="btn btn-primary" style="width:100%; display:block">Comprar (30,25 €)</a>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">FUTBOLMANIA <span>⚽</span></div>
+            <div class="footer-links">
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Contacto</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 FUTBOLMANIA | Smart Commerce AR
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

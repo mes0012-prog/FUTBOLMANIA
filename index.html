@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTBOLMANIA ⚽ | Tu Tienda de Fútbol</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Model Viewer for 3D content -->
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-container">
+            <a href="index.html" class="logo">
+                <img src="img/logo.png" alt="FUTBOLMANIA Logo" class="header-logo">
+            </a>
+            <button class="menu-toggle" aria-label="Abrir menú"
+                onclick="document.querySelector('nav').classList.toggle('active')">
+                ☰
+            </button>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Inicio</a></li>
+                    <li><a href="camisetas.html">Camisetas</a></li>
+                    <li><a href="estadios.html">Estadios 3D</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section con Modelo 3D y Estrategia de Precios -->
+        <section class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>Siente la pasión del fútbol en 3D</h1>
+                    <p class="hero-subtitle">Descubre la 1ª Equipación del Parma Calcio. Interactúa con la camiseta en
+                        3D antes de comprar.</p>
+
+                    <!-- Estrategia Precios (Tema 14) -->
+                    <div class="pricing-card">
+                        <h3>Desglose de Precio Transparente</h3>
+                        <ul>
+                            <li><strong>Coste Total de Prod.:</strong> 17,00 €</li>
+                            <li><strong>Margen Beneficio:</strong> 8,00 €</li>
+                            <li><strong>Precio Base:</strong> 25,00 €</li>
+                            <li><strong>IVA (21%):</strong> + 5,25 €</li>
+                        </ul>
+                        <div class="hero-price">Total: 30,25 €</div>
+                        <p class="pricing-justification">Precio competitivo en el mercado digital gracias a nuestra
+                            optimización omnicanal.</p>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#comprar" class="btn btn-primary">Comprar Ahora</a>
+                        <button class="btn btn-secondary" onclick="openQRModal()">Ver en AR (QR Unity)</button>
+                    </div>
+                </div>
+
+                <div class="hero-image model-container">
+                    <!-- Modelo 3D Principal (Camiseta Parma) -->
+                    <model-viewer src="models/parma/scene.gltf" alt="Parma 1ª Equipación 3D" auto-rotate camera-controls
+                        ar ar-modes="webxr scene-viewer quick-look" environment-image="neutral" shadow-intensity="1">
+                    </model-viewer>
+                </div>
+            </div>
+        </section>
+
+        <!-- Especificaciones de Producto -->
+        <section class="specs-section">
+            <div class="container">
+                <h2 class="section-title">Especificaciones de la Equipación</h2>
+                <div class="specs-grid">
+                    <div class="spec-card">
+                        <span class="icon">👕</span>
+                        <h3>Material</h3>
+                        <p>100% Poliéster reciclado transpirable.</p>
+                    </div>
+                    <div class="spec-card">
+                        <span class="icon">📏</span>
+                        <h3>Tallas</h3>
+                        <p>Disponible desde S hasta XXL. Ajuste Slim Fit.</p>
+                    </div>
+                    <div class="spec-card">
+                        <span class="icon">🧼</span>
+                        <h3>Cuidado</h3>
+                        <p>Lavar a máquina en frío. No usar secadora.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categorías (Nuevas) -->
+        <section class="categories-section">
+            <div class="container">
+                <h2 class="section-title">Explora Nuestras Colecciones</h2>
+                <div class="categories">
+                    <a href="camisetas.html" class="category-card">
+                        <div class="img-placeholder"
+                            style="background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);">👕</div>
+                        <div class="category-info">
+                            <h3>Camisetas Varias</h3>
+                            <p>Toda la colección en 3D (Porto, Botafogo, Murcia...)</p>
+                        </div>
+                    </a>
+                    <a href="estadios.html" class="category-card featured-category">
+                        <div class="img-placeholder"
+                            style="background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);">🏟️</div>
+                        <div class="category-info">
+                            <h3>Estadios 3D</h3>
+                            <p>Interactúa con Anfield, Wanda y más.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Confianza -->
+        <section class="trust">
+            <div class="container trust-container">
+                <div class="trust-item">
+                    <h3>🔒 Pago Seguro</h3>
+                    <p>Pasarela cifrada y autenticada.</p>
+                </div>
+                <div class="trust-item">
+                    <h3>📦 Envío 24/48h</h3>
+                    <p>Recíbelo rápido y en perfectas condiciones.</p>
+                </div>
+                <div class="trust-item">
+                    <h3>↩️ Devolución 30 Días</h3>
+                    <p>Si no te convence, devuélvelo sin coste extra.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="logo">FUTBOLMANIA <span>⚽</span></div>
+            <div class="footer-links">
+                <a href="#">Política de Privacidad</a>
+                <a href="#">Términos y Condiciones</a>
+                <a href="#">Contacto</a>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 FUTBOLMANIA | Smart Commerce AR – Digitalización de la Experiencia de Compra.
+            </div>
+        </div>
+    </footer>
+
+    <!-- QR Modal for Unity AR -->
+    <div id="qrModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeQRModal()">&times;</span>
+            <h2>Escanea para ver en AR</h2>
+            <p>Utiliza la App de Unity para detectar el marcador de la primera equipación del Parma.</p>
+            <div class="qr-placeholder">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=UnityAR-Parma-1st-Kit"
+                    alt="Código QR AR">
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function openQRModal() {
+            document.getElementById("qrModal").style.display = "flex";
+        }
+
+        function closeQRModal() {
+            document.getElementById("qrModal").style.display = "none";
+        }
+
+        window.onclick = function (event) {
+            var modal = document.getElementById("qrModal");
+            if (event.target == modal) {
+                modal.style.display = "none";
+            }
+        }
+    </script>
+</body>
+
+</html>

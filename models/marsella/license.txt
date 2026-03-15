@@ -1,0 +1,11 @@
+Model Information:
+* title:	Maillot Olympique De Marseille
+* source:	https://sketchfab.com/3d-models/maillot-olympique-de-marseille-563b2a7f3ee840f39988dddf6f942610
+* author:	marie.cruciani (https://sketchfab.com/marie.cruciani)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Maillot Olympique De Marseille" (https://sketchfab.com/3d-models/maillot-olympique-de-marseille-563b2a7f3ee840f39988dddf6f942610) by marie.cruciani (https://sketchfab.com/marie.cruciani) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

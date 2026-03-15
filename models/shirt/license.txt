@@ -1,0 +1,11 @@
+Model Information:
+* title:	Football Shirt
+* source:	https://sketchfab.com/3d-models/football-shirt-3597cd7b24444a6ab8642c16d7691d3b
+* author:	Germán Insua (https://sketchfab.com/ginsua)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Football Shirt" (https://sketchfab.com/3d-models/football-shirt-3597cd7b24444a6ab8642c16d7691d3b) by Germán Insua (https://sketchfab.com/ginsua) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

@@ -1,0 +1,11 @@
+Model Information:
+* title:	EMIRATES STADIUM
+* source:	https://sketchfab.com/3d-models/emirates-stadium-c16874e295b84031877b5ac10f9db23f
+* author:	PeeJaa (https://sketchfab.com/PeeJaa)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "EMIRATES STADIUM" (https://sketchfab.com/3d-models/emirates-stadium-c16874e295b84031877b5ac10f9db23f) by PeeJaa (https://sketchfab.com/PeeJaa) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
